@@ -1,0 +1,178 @@
+header{
+    background-color: white;
+    height: 90px;
+    position:fixed;
+    top: 0;
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+body{
+    background-color: lightgrey;
+    margin: 0;
+}
+
+header p{
+    font-size: 30px;
+}
+
+header div{
+     display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 40px;
+}
+
+header a{
+ text-decoration: none;
+    color: #000;
+    font-size: 20px;
+}
+
+.banner{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.content{
+    padding-right: 800px;
+    width: 500px;
+    padding: 10px;
+}
+
+.banner h2{
+text-align: center;
+font-size: 25px;
+background-color: white;
+padding: 5px;
+}
+
+
+.banner h5{
+text-align: center;
+font-size: 16px;
+
+}
+
+.banner .c{
+    background-color: #000;
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 180px;
+}
+
+.banner img{
+    width: 500px;
+   margin-right: 30px;
+    border-radius: 10px;
+}
+
+.ft{
+    width: 95%;
+    border-radius: 10px;
+    background-color: rgb(6, 152, 6);
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+.rt {
+text-align: center;
+padding: 60px 5%;
+}
+
+
+.one{
+    background-color: white;
+    border: 2px gray  solid;
+    width: 33%;
+    margin-left: -100px;
+}
+
+.two{
+     background-color: white;
+    border: 2px gray  solid;
+    width: 33%;
+    margin-left: 500px;
+    margin-top: -200px;
+}
+
+.three{
+     background-color: white;
+    border: 2px gray  solid;
+    width: 33%;
+    margin-left: 1050px;
+     margin-top: -250px;
+}
+
+.four{
+    background-color: white;
+    width: 50%;
+    padding: 10px;
+    margin-top: -50px;
+    height: 95px;
+}
+
+.five{
+    background-color: rgb(176, 230, 176);
+    width: 100%;
+    padding: 10px;
+    margin-left: 850px;
+    margin-top: -105px;
+}
+
+.six{
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(194, 194, 194);
+}
+
+.qq h2,pre{
+    margin-left: 20px;
+}
+
+.qq pre a{
+    text-decoration: none;
+    color: #000;
+}
+
+.seven{
+    width: 50%;
+    height: 50%;
+     padding-bottom: 20px;
+     text-align: center;
+    background-color: rgb(176, 230, 176);
+    border-radius: 10px;
+    margin-left: 400px;
+}
+
+footer{
+    width: 100%;
+    padding: 15px;
+    background-color: rgb(37, 36, 36);
+   color: white; 
+   text-align: center;
+}
+
+.x:hover{
+    color: turquoise;
+}
+
+.y:hover{
+color: turquoise;
+}
+
+
+
+
